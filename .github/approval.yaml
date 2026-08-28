@@ -1,0 +1,5 @@
+approval_rules:
+  - name: test approval since I am stupid
+    description: md approval
+    paths: "**/*.md"
+    required_approvers: flywithyuzuru-ai
